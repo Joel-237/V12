@@ -37,7 +37,7 @@ app.use((err, req, res, next) => {
 });
 
 // Start server
-const PORT = env.PORT;
+const PORT = process.env.PORT || env.PORT;
 app.listen(PORT, () => {
   logger.info(`Chatflow server started on port ${PORT}`);
   logger.info(`Environment: ${env.NODE_ENV}`);
