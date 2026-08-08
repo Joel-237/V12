@@ -41,11 +41,11 @@ class QualificationService {
 
   getQualificationQuestion(lead) {
     const missing = [];
-    if (!lead.sector) missing.push({ field: 'sector', question: 'Vous êtes dans quel secteur d'activité ?' });
+    if (!lead.sector) missing.push({ field: 'sector', question: 'Vous êtes dans quel secteur d\'activité ?' });
     else if (!lead.company) missing.push({ field: 'company', question: 'Quel est le nom de votre entreprise ?' });
     else if (!lead.volume) missing.push({ field: 'volume', question: 'À peu près, combien de messages WhatsApp vous recevez par jour ?' });
     else if (!lead.problem) missing.push({ field: 'problem', question: 'Quel est le principal problème que vous rencontrez avec vos conversations ?' });
-    else if (!lead.interest_level) missing.push({ field: 'interest_level', question: 'Sur une échelle de 1 à 10, quel est votre intérêt pour l'automatisation ?' });
+    else if (!lead.interest_level) missing.push({ field: 'interest_level', question: 'Sur une échelle de 1 à 10, quel est votre intérêt pour l\'automatisation ?' });
     else if (!lead.budget) missing.push({ field: 'budget', question: 'Avez-vous un budget défini pour cette solution ?' });
 
     return missing[0] || null;
