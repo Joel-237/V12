@@ -41,7 +41,7 @@ class QualificationService {
 
   getQualificationQuestion(lead) {
     const missing = [];
-    if (!lead.sector) missing.push({ field: 'sector', question: "Vous êtes dans quel secteur d'activité ?" });
+    if (!lead.sector) missing.push({ field: 'sector', question: "Vous êtes dans quel secteur dactivité ?" });
     else if (!lead.company) missing.push({ field: 'company', question: 'Quel est le nom de votre entreprise ?' });
     else if (!lead.volume) missing.push({ field: 'volume', question: 'À peu près, combien de messages WhatsApp vous recevez par jour ?' });
     else if (!lead.problem) missing.push({ field: 'problem', question: 'Quel est le principal problème que vous rencontrez avec vos conversations ?' });
